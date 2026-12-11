@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Grep|Glob|Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "args": ["run", "--no-project", "--python", "3.12", "--quiet", "${CLAUDE_PLUGIN_ROOT}/lacat/usa.py", "pre"],
+            "timeout": 900
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "args": ["run", "--no-project", "--python", "3.12", "--quiet", "${CLAUDE_PLUGIN_ROOT}/lacat/usa.py", "post"],
+            "timeout": 300
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "lacat-cabinet",
+  "owner": { "name": "Mădălina Cocea" },
+  "description": "Lacătul cabinetului: pseudonimizare locală pentru documente de pacient în Claude.",
+  "plugins": [
+    { "name": "lacat-cabinet", "source": "./", "description": "Claude nu vede datele reale ale pacienților din privat/." }
+  ]
+}

@@ -1,0 +1,161 @@
+# Cuvinte pe care lacătul nu le mască niciodată (titluri de rubrici, roluri, termeni clinici).
+# Medicamentele se iau automat din nomenclatorul ANMDMR din referinte/.
+# Lista clinicii, pe care o completează medicul, e în cabinet/exceptii-anonimizare.txt.
+Pacient
+Pacienta
+Pacientul
+Pacientului
+Pacientei
+Sex
+Vârsta
+UPU
+ATI
+CAS
+CNAS
+FO
+Astrup
+APP
+AHC
+MI
+HTA
+DZ
+TA
+AV
+FR
+SpO2
+Kussmaul
+Clinica Medicală II
+Medicină Internă
+Secția
+Salon
+Medic de familie
+Medic curant
+Mama
+Tata
+Fiica
+Fiul
+Soția
+Soțul
+Antecedente
+Alergii
+Diagnostic
+Tratament
+Recomandări
+Evoluție
+Persoană
+Persoana de contact
+Data
+Ocupație
+Domiciliu
+Telefon
+Asigurat
+Abdomen
+Creatinină
+Creatinina
+Dislipidemie
+Glicemie
+Glicemii
+Cetonemie
+Uree
+Consult
+Consult diabetologie
+Consult stomatologic
+Diabetologie
+Ambulatoriul de diabet
+Ambulatoriu
+Ambulatoriul
+Vezi
+Motivele internării
+Date administrative
+Export
+Foaie
+Foaie de observație
+Foaie de gardă
+Gardă
+Plan
+Ex
+Rezultat
+Interval de referință
+Analiza
+Hematologie
+Biochimie
+Gazometrie
+Validat
+Leucocite
+Hemoglobină
+Hematocrit
+Trombocite
+Sodiu
+Potasiu
+Clor
+Lipază
+Proteina C reactivă
+Sumar de urină
+Examen
+CNP
+Internării
+Internare
+La
+Laborator
+Laboratorul de analize medicale
+Secția
+Medic trimițător
+Recoltat
+Buletin de analize
+Stimate coleg
+Medic
+Persoanele
+Motivele
+Motivele internării
+Investigații
+Diagnostice
+Rezultatele
+Document sintetic
+UM
+Extracție
+Extracție dentară
+Dentară
+Noaptea
+Biolog
+# analize și servicii pe care modelul le confundă cu instituții
+Interval de referință
+Interval
+Referință
+Lactat
+Glucoză
+Glucoză urinară
+Urinară
+Ambulatoriul
+Ambulatoriul de cardiologie
+Cardiologie
+Ambulatoriul de diabet
+# titluri și formule de adresare (nu sunt nume)
+doctor
+doctorul
+doctora
+doamna
+doamnă
+domnul
+domnule
+profesor
+profesoara
+profesoară
+asistenta
+asistentă
+rezident
+rezidentul
+doamna doctor
+domnul doctor
+# substantive medicale comune, scrise cu majusculă la început de propoziție
+Antibioticul
+Antibiotic
+Tratamentul
+Medicamentul
+Pastila
+Pastilele
+Analizele
+Insulina
+Oprit
+Oprită
+Oprite
+Opriți

@@ -1,0 +1,8 @@
+{
+  "name": "lacat-cabinet",
+  "version": "2.0.0",
+  "description": "Lacătul cabinetului: Claude nu vede datele reale ale pacienților din privat/. Copii pseudonimizate local (anonimizator pentru limba română, OCR local), reîntregire locală pentru medic. Lucrează numai în folderele care au privat/.",
+  "author": { "name": "Mădălina Cocea" },
+  "license": "MIT",
+  "keywords": ["anonimizare", "pseudonimizare", "medicina", "romana", "OCR"]
+}
